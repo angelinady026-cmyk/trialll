@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Our Little Memory Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene">
+    <div class="card" id="card">
+
+      <!-- PAGE 1: STANDALONE FRONT COVER -->
+      <section class="page cover" id="cover">
+        <img src="images/cover.png" alt="Page 1 - Cover">
+        <button class="open-button" id="openButton">Open the card ✨</button>
+      </section>
+
+      <!-- INSIDE SPREAD: PAGE 2 + PAGE 3 -->
+      <section class="inside-spread" id="insideSpread" aria-hidden="true">
+
+        <!-- PAGE 2 -->
+        <section class="page letter-page">
+          <img id="letterHidden" src="images/letter-hidden.png" alt="Page 2 - Letter hidden">
+          <button class="seal" id="seal" aria-label="Open the letter">♥</button>
+          <div class="letter-revealed" id="letterRevealed">
+            <img src="images/letter-revealed.png" alt="Page 2 - Letter revealed">
+          </div>
+          <div class="floating-sparkles" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+        </section>
+
+        <!-- PAGE 3 + ITS BACK, PAGE 4 -->
+        <div class="memory-leaf" id="memoryLeaf" role="button" tabindex="0" aria-label="Turn Page 3 to reveal Page 4">
+          <div class="leaf-face memory-front">
+            <img src="images/memories.png" alt="Page 3 - Memory photos">
+            <div class="photo-glow"></div>
+            <div class="turn-hint">Tap to turn →</div>
+            <span class="floating-petal p1"></span>
+            <span class="floating-petal p2"></span>
+            <span class="floating-petal p3"></span>
+          </div>
+
+          <div class="leaf-face flower-back">
+            <img id="flowerImage" src="images/flowers-hidden.png" alt="Page 4 - Flowers hidden">
+            <div class="flower-effects" id="flowerEffects" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="mic-panel">
+              <p id="micStatus">Blow toward your phone microphone 🌬️</p>
+              <button class="mic-button" id="micButton">Enable microphone</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
